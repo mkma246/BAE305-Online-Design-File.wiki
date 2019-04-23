@@ -4,6 +4,7 @@
 ### April 22, 2019
 ***
 ## Summary
+Our project group set out to design a device which would resemble the infamous Clapper, a sound-activated circuit which activates and deactivates upon the initiation of two claps. 
 
 ## Materials
 
