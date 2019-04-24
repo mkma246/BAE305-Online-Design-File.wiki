@@ -16,7 +16,11 @@ Our project group set out to design a device which would resemble the infamous C
 * MCIGICM 2 Channel DC 5V Relay Module for Arduino
 * DAOKI 5PCS High Sensitivity Sound Microphone Sensor
 * Breadboard
-*## Design Procedures
+* Arduino Connection Wires
+* LED Light
+* Plastic Shell from the Earlier Electric Car Labs
+
+## Design Procedures
 
 
 ## Design Decision Discussion
