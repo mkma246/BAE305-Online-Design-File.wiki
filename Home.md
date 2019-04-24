@@ -15,6 +15,7 @@ Our project group set out to design a device which would resemble the infamous C
 
 ## Design Decision Discussion
 _**Could a competent engineer build on top of your design with modifications to provide different capabilities?**_
+
 Because this design is so modular, it can be changed to match the specifications of any user. Instead of a lamp, the device activated by the circuit could be exchanged for anything with a voltage compatible with the relay, such as a fan or stereo. It is entirely feasible that our design process can be replicated and built upon. 
 
 ## Test Procedures
