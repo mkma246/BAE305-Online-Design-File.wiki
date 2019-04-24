@@ -22,7 +22,7 @@ Our project group set out to design a device which would resemble the infamous C
 * 4 Metal Screws
 
 ## Design Procedures
-
+The design procedure for the clapper lamp began...
 
 ## Design Decision Discussion
 _**Could a competent engineer build on top of your design with modifications to provide different capabilities?**_
