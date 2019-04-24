@@ -22,4 +22,4 @@ By the end of the project, we succeeded in building a device responsive to a rea
 
 ![](https://github.com/mkma246/BAE305-Online-Design-File/blob/master/Screen%20Shot%202019-04-22%20at%202.23.03%20PM.png?raw=true)
 
-[Click Here](https://www.youtube.com/watch?v=kAjc_pW_XH0) to view our final video
+### [Click Here](https://www.youtube.com/watch?v=kAjc_pW_XH0) to view our final video
