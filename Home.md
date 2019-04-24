@@ -18,7 +18,7 @@ Our project group set out to design a device which would resemble the infamous C
 * Breadboard
 * Arduino Connection Wires
 * LED Light
-* Plastic Shell from the Earlier Electric Car Labs
+* Plastic Shell from the BAE305 Electric Car Labs
 
 ## Design Procedures
 
