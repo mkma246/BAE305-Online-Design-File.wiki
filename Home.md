@@ -14,6 +14,10 @@ Our project group set out to design a device which would resemble the infamous C
 ## Design Decision Discussion
 
 ## Test Procedures
+Once the circuit is completely constructed, the accuracy of the sound sensor can be tested by monitoring the response light on the DAPP Inc microphone sensor, the in-circuit LED, and the wired-in lamp. 
+1. Clap twice in quick fashion (with a half a second delay between claps) first close and loud to the microphone. You should see the response lights on the microphone indicate a clap was recorded. If not, try clapping again with a slightly different syncopation and at a slightly higher volume. If the claps still don't register after several attempts, the timing or the Serial.Begin in the code needs to be adjusted. Once either the LED or lamp lights up, move on to the next step.  
+2. If only the LED lights up, there is an issue in the lamp wiring that needs to be addressed, either between the lamp and the relay or the relay and the breadboard. Go back to the design procedures and re-check the wiring. Once this wiring issue is resolved, move on to the next step. If the LED doesn't light up but the lamp does, this is not a major concern and you can continue to the next step.
+3. Once the function of the circuit is established, the code can still be adjusted for greater sensitivity and range by adjusting the Serial.Begin.
 
 ## Test Results and Discussion
 
