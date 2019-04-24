@@ -4,7 +4,7 @@
 ### April 22, 2019
 ***
 ## Summary
-Our project group set out to design a device which would resemble the infamous Clapper, a sound-activated circuit which activates and deactivates upon the initiation of two claps. 
+Our project group set out to design a device which would resemble the infamous Clapper, a sound-activated circuit which activates and deactivates upon the initiation of two claps. The design of the circuit was a group effort in which we researched and used the appropriate microcontrollers, audio detecting equipment, and relays. Including other materials, we used a RedBoard, 5V DC to 128V AC relay, and DAPP Inc microphone sensor. Testing the device for function was a method of clapping and tweaking the code for sensitivity. We were successful in our project after several iterative attempts at coding the RedBoard appropriately in Arduino. 
 
 ## Materials
 
