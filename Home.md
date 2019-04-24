@@ -19,6 +19,7 @@ Our project group set out to design a device which would resemble the infamous C
 * Arduino Connection Wires
 * LED Light
 * Plastic Shell from the BAE305 Electric Car Labs
+* 4 Metal Screws
 
 ## Design Procedures
 
