@@ -8,9 +8,15 @@ Our project group set out to design a device which would resemble the infamous C
 
 ## Materials
 * Arduino RedBoard
-
-
-## Design Procedures
+* Simple Vintage Lamp
+* Soldering Equipment
+* Electrical Wire
+* Electrical Tape
+* Microphone Sensor AVC PIC High Sensitivity Sound Detection
+* MCIGICM 2 Channel DC 5V Relay Module for Arduino
+* DAOKI 5PCS High Sensitivity Sound Microphone Sensor
+* Breadboard
+*## Design Procedures
 
 
 ## Design Decision Discussion
