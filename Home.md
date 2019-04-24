@@ -8,13 +8,15 @@ Our project group set out to design a device which would resemble the infamous C
 
 ## Materials
 
-## Assembly Procedures
+## Design Procedures
 
 ## Code Used
 ![](https://github.com/mkma246/BAE305-Online-Design-File/blob/master/Screen%20Shot%202019-04-22%20at%202.23.03%20PM.png?raw=true)
 
-## Test Equiptment
+## Design Decision Discussion
 
 ## Test Procedures
+
+## Test Results and Discussion
 
 ## Conclusions and Finalization
