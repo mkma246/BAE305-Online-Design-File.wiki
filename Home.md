@@ -12,6 +12,7 @@ Our project group set out to design a device which would resemble the infamous C
 
 
 ## Design Decision Discussion
+_Could competent engineer build on top of your design with modifications to provide different capabilities?_
 
 ## Test Procedures
 Once the circuit is completely constructed, the accuracy of the sound sensor can be tested by monitoring the response light on the DAPP Inc microphone sensor, the in-circuit LED, and the wired-in lamp. 
@@ -20,6 +21,12 @@ Once the circuit is completely constructed, the accuracy of the sound sensor can
 3. Once the function of the circuit is established, the code can still be adjusted for greater sensitivity and range by adjusting the Serial.Begin.
 
 ## Test Results and Discussion
+_What are the capabilities of this system?_
+
+_Where would this design work?_
+
+_ How well does it work? What are its limitations? What can it not do?_
+
 
 ## Conclusions and Finalization
 By the end of the project, we succeeded in building a device responsive to a reasonably volumed clap from an appropriate distance. This was achieved primarily by making adjustments to the code. The final version of the code is as it appears below:
