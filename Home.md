@@ -42,6 +42,8 @@ With the use of two claps half a second apart, this system is able to turn on ha
 
 _**Where would this design work?**_
 
+This design can function in a home or office setting. Minor adjustments can be made to accommodate other devices as well.  
+
 _**How well does it work? What are its limitations? What can it not do?**_
 
 
