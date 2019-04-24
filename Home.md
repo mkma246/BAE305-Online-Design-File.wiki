@@ -25,7 +25,7 @@ _What are the capabilities of this system?_
 
 _Where would this design work?_
 
-_ How well does it work? What are its limitations? What can it not do?_
+_How well does it work? What are its limitations? What can it not do?_
 
 
 ## Conclusions and Finalization
