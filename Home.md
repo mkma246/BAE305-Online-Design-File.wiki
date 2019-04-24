@@ -37,6 +37,8 @@ Once the circuit is completely constructed, the accuracy of the sound sensor can
 ## Test Results and Discussion
 _**What are the capabilities of this system?**_
 
+With the use of two claps half a second apart, this system is able to turn on hands-free from a distance. With this device, the user can turn on a lamp across the room from them. 
+
 _**Where would this design work?**_
 
 _**How well does it work? What are its limitations? What can it not do?**_
