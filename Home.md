@@ -1,6 +1,6 @@
 ## "The Clapper" Online Design File
 ***
-### By Nick Henry, Mollye Malone, Truc Nguyen, and Julia Parker
+### By Nicholas Henry, Mollye Malone, Truc Nguyen, and Julia Parker
 ### April 22, 2019
 ***
 ## Summary
