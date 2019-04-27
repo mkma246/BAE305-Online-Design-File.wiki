@@ -22,7 +22,15 @@ Our project group set out to design a device which would resemble the infamous C
 * 4 Metal Screws
 
 ## Design Procedures
-The design procedure for the clapper lamp began...
+The design procedure for the clapper lamp began with the decision to have the clapper as the final product. Once this decision was made, research into micro-controllers and standard assembly processes was conducted. From this research, it was found originally that a Raspberry Pi controller may be the best option for the product due to its high level of processing capabilities. However, after further development into the product research, it was decided to use the Arduino Red board because of previous experience, convenience, and potential positive outcome. The only reason the Pi was being considered was because it was originally thought that an Arduino would not be a viable option, but after figuring out that it was one, the group made the decision to use it.
+
+The next step into the design procedure included creating the circuit diagram and gathering the needed equipment to start making the code. These two processes were done at the same time until most of the needed equipment was gathered and a working circuit was designed. The circuit design was never changed beyond the scope of adding extra components, but the equipment and code changed a lot throughout the progression of the report. Once the design was finished, the first product was built.
+
+The building of the product began by taking the purchased lamp, cutting one of the two wires leading into the lamp, and soldering electrical wired to each end. The purpose of this was to later input these wires into the relay. Next, the arduino was wired with the breadboard by connecting the controller to an LED and the DAOKI sound detector to begin testing the code. This setup was used for a long time while modifications to the code were made until a code was developed that supported and required a two clap input to stimulate the LED to be turned on or off. However, it was quickly discovered that the DAOKI sound detector was mainly used for digital input, making it not a great option for analog reading with a clap sound. So, the development of the product continued by purchasing AVC PIC high sensitivity sound detector that supports better detection and calibration.
+
+The remainder of the procedure included calibrating the raspberry pi to respond to sound inputs into the detector. This was the most difficult part pertaining to the entire project. The ongoing issue was that it required very loud claps to stimulate the sound sensor. This was originally thought to be because 
+
+
 
 ## Design Decision Discussion
 _**Could a competent engineer build on top of your design with modifications to provide different capabilities?**_
