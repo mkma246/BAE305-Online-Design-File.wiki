@@ -34,7 +34,6 @@ The conclusion of the design procedure included the final construction of the pr
 
 ![](https://github.com/mkma246/BAE305-Online-Design-File/blob/master/IMG_1638.JPG)
 
-
 ## Design Decision Discussion
 _**Could a competent engineer build on top of your design with modifications to provide different capabilities?**_
 
