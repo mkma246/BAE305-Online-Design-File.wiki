@@ -32,9 +32,6 @@ The remainder of the procedure included calibrating the Arduino to respond to so
 
 The conclusion of the design procedure included the final construction of the product. First, the lamp was placed into the relay, and the relay was wired to replace the original output that turned on the LED. Next, the LED was rewired into the circuit, and the code was revised so that the LED would still be a part of the circuit for testing in the situation that a wall plug was not available. Next, the wheels and other parts of the plastic shell of the car were removed to include only the breadboard, the Arduino, and the battery power supply. Lastly, the relay was drilled into the plastic to make the product more professional and organized. The following picture shows the circuit of the final product:
 
-![](https://github.com/mkma246/BAE305-Online-Design-File/blob/master/IMG_1638.JPG)
-
-
 ![](https://github.com/mkma246/BAE305-Online-Design-File/blob/master/IMG_1642.JPG)
 
 ## Design Decision Discussion
