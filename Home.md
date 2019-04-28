@@ -26,7 +26,7 @@ The design procedure for the clapper lamp began with the decision to have the cl
 
 The next step into the design procedure included creating the circuit diagram and gathering the needed equipment to start making the code. These two processes were done at the same time until most of the needed equipment was gathered and a working circuit was designed. The circuit design was never changed beyond the scope of adding extra components, but the equipment and code changed a lot throughout the progression of the report. Once the design was finished, the first product was built.
 
-
+![](https://github.com/mkma246/BAE305-Online-Design-File/blob/master/Picture1.png?raw=true)
 
 The building of the product began by taking the purchased lamp, cutting one of the two wires leading into the lamp, and soldering electrical wired to each end. The purpose of this was to later input these wires into the relay. Next, the arduino was wired with the breadboard by connecting the controller to an LED and the DAOKI sound detector to begin testing the code. This setup was used for a long time while modifications to the code were made until a code was developed that supported and required a two clap input to stimulate the LED to be turned on or off. However, it was quickly discovered that the DAOKI sound detector was mainly used for digital input, making it not a great option for analog reading with a clap sound. So, the development of the product continued by purchasing AVC PIC high sensitivity sound detector that supports better detection and calibration.
 
@@ -58,6 +58,7 @@ This design can function in a home or office setting. Minor adjustments can be m
 
 _**How well does it work? What are its limitations? What can it not do?**_
 
+After making final alterations the device works upon the initiation of two claps approximately 85% of the time. Because of the sensitivity of the circuit, it is unable to work in all circumstances, hence a poor sequence of clapping might limit the use of the device. Additionally, the device can often respond to a sequence of noises that resembles clapping, such as a couple of coughs from a person in the room. That said, it cannot respond to claps at too far of a distance, approximately any distance above three meters away. 
 
 ## Conclusions and Finalization
 By the end of the project, we succeeded in building a device responsive to a reasonably volumed clap from an appropriate distance. This was achieved primarily by making adjustments to the code. The final version of the code is as it appears below:
